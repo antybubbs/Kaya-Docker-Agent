@@ -1,4 +1,6 @@
-requests==2.33.0
-docker==7.1.0
-cryptography==50.0.0
-smbprotocol==1.15.0
+requests==2.34.2
+docker==7.2.0
+cryptography==51.0.1
+smbprotocol==1.18.0
+certifi==2026.11.20
+urllib3==2.8.1
